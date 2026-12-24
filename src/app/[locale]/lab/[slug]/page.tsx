@@ -25,11 +25,14 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: LabArticleParams): Promise<Metadata> {
   const locale = await readLocale(params);
-  const found = findLabVersion((await params).slug);
+  const found = findLabVersion((await params).slug, locale);
   if (!found) return {};
 
   const { item, language, version } = found;
-  const { title, summary: description } = version;
+  const { title, description } = version.seo ?? {
+    title: `${version.title} · Amawa Lab`,
+    description: version.summary,
+  };
   // A piece without a version in this language points to the language it was written in.
   const canonical = labPath(isLocale(language) ? language : locale, version.slug);
   const paths = Object.fromEntries(
@@ -39,7 +42,7 @@ export async function generateMetadata({ params }: LabArticleParams): Promise<Me
   );
 
   return {
-    title: { absolute: `${title} · Amawa Lab` },
+    title: { absolute: title },
     description,
     alternates: { canonical, languages: languageAlternates(paths) },
     openGraph: { type: "article", title, description, url: canonical, images: [item.photo.src] },
@@ -49,7 +52,7 @@ export async function generateMetadata({ params }: LabArticleParams): Promise<Me
 
 export default async function LabArticlePage({ params }: LabArticleParams) {
   const locale = await readLocale(params);
-  const found = findLabVersion((await params).slug);
+  const found = findLabVersion((await params).slug, locale);
   if (!found) notFound();
 
   const { item, language, version } = found;

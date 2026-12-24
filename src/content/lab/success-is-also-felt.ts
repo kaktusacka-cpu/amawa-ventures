@@ -22,6 +22,11 @@ export const successIsAlsoFelt: LabItem = {
       slug: "el-exito-tambien-se-siente",
       title: "El éxito también se siente",
       summary: "La dimensión humana del éxito en la gestión de proyectos y la innovación.",
+      seo: {
+        title: "Cómo medir el éxito de un proyecto · Amawa Lab",
+        description:
+          "La dimensión humana del éxito en la gestión de proyectos y la innovación, más allá de los datos.",
+      },
       body: `
 <p><strong>Podemos medir el éxito de un proyecto, pero ¿podemos medir cómo lo viven las personas?</strong></p>
 <p>Mi participación en las Jornadas de Digitalización e Innovación de la Universitat de València y en el 20.º aniversario del PMI Valencia Chapter me hizo volver a reflexionar sobre algo que, después de años trabajando en innovación y emprendimiento, sigue resonando en mí: la percepción de las personas para las que trabajamos es una de las variables más importantes del éxito de cualquier proyecto.</p>
@@ -52,6 +57,11 @@ export const successIsAlsoFelt: LabItem = {
       slug: "success-is-also-felt",
       title: "Success is also felt",
       summary: "The human dimension of success in project management and innovation.",
+      seo: {
+        title: "How to measure the success of a project · Amawa Lab",
+        description:
+          "The human dimension of success in project management and innovation, beyond the data.",
+      },
       body: `
 <p><strong>We can measure a project's success, but can we measure how people experience it?</strong></p>
 <p>Taking part in the Digitalisation and Innovation Conference at the Universitat de València and in the 20th anniversary of the PMI Valencia Chapter made me reflect once more on something that, after years of working in innovation and entrepreneurship, still resonates with me: the perception of the people we work for is one of the most important variables in the success of any project.</p>

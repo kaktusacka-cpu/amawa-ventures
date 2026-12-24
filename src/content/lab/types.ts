@@ -45,6 +45,8 @@ export type LabVersion = {
   slug: string;
   title: string;
   summary: string;
+  /** Title and description for search engines and shared links, when they differ from the page */
+  seo?: { title: string; description: string };
   /** HTML written by the team. Links to other pieces are written as href="lab:slug". */
   body: string;
   /** Sources, as a list of <li> */

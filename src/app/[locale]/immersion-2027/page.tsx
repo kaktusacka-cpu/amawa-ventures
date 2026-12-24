@@ -7,7 +7,7 @@ import { routePath } from "@/lib/routes";
 import { getSiteUrl } from "@/lib/site-url";
 
 function ImmersionWithEvent({ locale }: { locale: Locale }) {
-  const { title, description } = metadataCopy[locale].immersion;
+  const { description } = metadataCopy[locale].immersion;
   const siteUrl = getSiteUrl();
 
   return (
@@ -17,7 +17,7 @@ function ImmersionWithEvent({ locale }: { locale: Locale }) {
         data={{
           "@context": "https://schema.org",
           "@type": "Event",
-          name: title,
+          name: "Valencia Startup Immersion 2027",
           description,
           startDate: "2027-02-17",
           endDate: "2027-02-26",

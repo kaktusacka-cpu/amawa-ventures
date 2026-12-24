@@ -22,78 +22,81 @@ export type PageName =
 
 type PageMetadata = { title: string; description: string };
 
-/** Title and description of each page for search engines and shared links. */
+/**
+ * Title and description of each page for search engines, browser tabs and shared links.
+ * Titles are shown exactly as written here; only the legal pages get the company name added.
+ */
 export const metadataCopy: Record<Locale, Record<PageName, PageMetadata>> = {
   es: {
     home: {
-      title: "Amawa Ventures",
+      title: "Amawa Ventures: innovación y negocios entre España y Europa Central",
       description:
-        "Programas de innovación, desarrollo de negocio internacional y experiencias de aprendizaje. Conectamos España con Europa Central y del Este.",
+        "Innovación, emprendimiento y negocios entre España y Europa Central y del Este. Programas, entrada en nuevos mercados y experiencias para equipos.",
     },
     programs: {
-      title: "Amawa Programs",
+      title: "Programas de innovación y emprendimiento para empresas y universidades",
       description:
-        "Programas de innovación, emprendimiento y desarrollo empresarial a medida para empresas, universidades, centros tecnológicos e instituciones.",
+        "Diseñamos programas a medida: bootcamps, intraemprendimiento y transferencia tecnológica para empresas, universidades y centros tecnológicos.",
     },
     bridge: {
-      title: "Amawa Bridge",
+      title: "Internacionalización de empresas entre España y Europa Central",
       description:
-        "Conectamos los ecosistemas de innovación de Europa Central y del Este con España: inmersiones de startups, delegaciones y misiones de innovación.",
+        "Ayudamos a startups y empresas a validar el mercado, encontrar clientes y dar los primeros pasos (soft landing) en España o Europa Central y del Este.",
     },
     immersion: {
-      title: "Valencia Startup Immersion 2027",
+      title: "Valencia Startup Immersion 2027: bootcamp para startups",
       description:
-        "Bootcamp en Valencia del 17 al 26 de febrero de 2027 para startups de Eslovaquia que quieran conocer el mercado español. Con REDIT.",
+        "Bootcamp en Valencia para startups de Eslovaquia que quieren entrar en el mercado español. Del 17 al 26 de febrero de 2027, con REDIT.",
     },
     innovationSafaris: {
-      title: "Innovation Safaris",
+      title: "Innovation Safaris: viajes de innovación a medida · Amawa",
       description:
-        "Inmersiones a medida en ecosistemas de innovación para equipos directivos, empresas, hubs, instituciones y universidades.",
+        "Visitas a empresas, startups, universidades y centros de innovación, con una agenda a medida para equipos directivos e instituciones.",
     },
     experiences: {
-      title: "Amawa Experiences",
+      title: "Team building para empresas y directivos en Valencia · Amawa",
       description:
-        "Expediciones, team building estratégico y retiros para equipos, docentes y estudiantes en Nepal, la costa de Valencia y Eslovaquia.",
+        "Team building en la naturaleza, retiros para directivos (offsites) y expediciones en grupo en Valencia, Nepal y Eslovaquia.",
     },
     nepal: {
-      title: "Nepal 2027 – En el corazón de los Himalayas",
+      title: "Nepal 2027: trekking en grupo por Manaslu · Amawa",
       description:
-        "Expedición internacional en grupo por la región de Manaslu, en Nepal, del 19 de marzo al 4 de abril de 2027.",
+        "Expedición internacional en grupo por la región de Manaslu, en los Himalayas de Nepal. Del 19 de marzo al 4 de abril de 2027.",
     },
     cases: {
-      title: "Casos de éxito",
+      title: "Casos de éxito en innovación e internacionalización · Amawa",
       description:
-        "Proyectos de Amawa Ventures en innovación, internacionalización y aprendizaje, con su contexto, su reto y sus resultados.",
+        "Proyectos reales de innovación, internacionalización y aprendizaje: de dónde partían, qué hicimos y qué resultados tuvieron.",
     },
     boost4market: {
-      title: "Boost4Market",
+      title: "Boost4Market: transferencia tecnológica con AIMPLAS · Amawa",
       description:
-        "Seis semanas para llevar tres tecnologías de AIMPLAS del laboratorio al mercado con talento emprendedor. Reto, programa y resultados.",
+        "Seis semanas para explorar el mercado de tres tecnologías de AIMPLAS con equipos de estudiantes y profesionales. Reto y resultados.",
     },
     learningThroughContribution: {
-      title: "Learning Through Contribution",
+      title: "Prácticas internacionales y deporte inclusivo en Nepal",
       description:
-        "Programa internacional de movilidad educativa y prácticas en Nepal con EWE Consortium, deporte inclusivo y comunidades locales.",
+        "Learning Through Contribution: movilidad y prácticas Erasmus+ en Nepal para estudiantes y docentes, con el Consorcio EWE.",
     },
     buildingStrongerBusinesses: {
-      title: "Building Stronger Businesses",
+      title: "Mentoring para startups y empresas · Amawa",
       description:
-        "Estrategia y desarrollo de negocio para startups: más de 120 startups y spin-offs mentorizadas por la fundadora de Amawa.",
+        "Building Stronger Businesses: estrategia, clientes, ventas y pitch. Más de 120 startups y spin-offs mentorizadas por la fundadora.",
     },
     about: {
-      title: "Nosotros",
+      title: "Quiénes somos: Martina Luckaničová y su equipo · Amawa",
       description:
-        "Quiénes somos, de dónde viene el nombre Amawa y el equipo de profesionales de Amawa Collective, entre Valencia y Košice.",
+        "Amawa Ventures trabaja en innovación y negocio internacional desde Valencia y Košice. Conoce a su fundadora y al Amawa Collective.",
     },
     lab: {
-      title: "Amawa Lab",
+      title: "Amawa Lab: artículos sobre innovación y emprendimiento",
       description:
-        "Artículos, reflexiones y herramientas sobre innovación, emprendimiento y aprendizaje del equipo de Amawa Ventures.",
+        "Artículos, reflexiones y herramientas sobre startups, innovación y aprendizaje, escritos por el equipo de Amawa Ventures.",
     },
     contact: {
-      title: "Contacto",
+      title: "Contacto: primera llamada de 30 minutos sin coste · Amawa",
       description:
-        "Cuéntanos qué necesitas. Primera llamada de 30 minutos, sin coste, para entender tu contexto y ver qué oferta encaja.",
+        "Cuéntanos qué necesitas. La primera llamada dura 30 minutos, no tiene coste y sirve para entender tu caso y ver cómo ayudarte.",
     },
     legalNotice: {
       title: "Aviso legal",
@@ -111,74 +114,74 @@ export const metadataCopy: Record<Locale, Record<PageName, PageMetadata>> = {
   },
   en: {
     home: {
-      title: "Amawa Ventures",
+      title: "Amawa Ventures: innovation across Spain and Central Europe",
       description:
-        "Innovation programmes, international business development and learning experiences. We connect Spain with Central and Eastern Europe.",
+        "Innovation, entrepreneurship and business between Spain and Central and Eastern Europe. Programmes, market entry and team experiences.",
     },
     programs: {
-      title: "Amawa Programs",
+      title: "Innovation and entrepreneurship programmes for companies and universities",
       description:
-        "Tailor-made innovation, entrepreneurship and business development programmes for companies, universities, technology centres and institutions.",
+        "We design tailor-made programmes: bootcamps, intrapreneurship and technology transfer for companies, universities and technology centres.",
     },
     bridge: {
-      title: "Amawa Bridge",
+      title: "Market entry in Spain and Central & Eastern Europe · Amawa",
       description:
-        "We connect the innovation ecosystems of Central and Eastern Europe with Spain: startup immersions, delegations and innovation missions.",
+        "We help startups and companies validate the market, find clients and take their first steps (soft landing) in Spain or Central and Eastern Europe.",
     },
     immersion: {
-      title: "Valencia Startup Immersion 2027",
+      title: "Valencia Startup Immersion 2027: enter the Spanish market",
       description:
-        "Bootcamp in Valencia from 17 to 26 February 2027 for startups from Slovakia that want to get to know the Spanish market. With REDIT.",
+        "A bootcamp in Valencia for startups from Slovakia that want to enter the Spanish market. 17 to 26 February 2027, with REDIT.",
     },
     innovationSafaris: {
-      title: "Innovation Safaris",
+      title: "Innovation Safaris: innovation study tours · Amawa",
       description:
-        "Tailor-made immersions in innovation ecosystems for leadership teams, companies, hubs, institutions and universities.",
+        "Visits to companies, startups, universities and innovation centres, with a tailor-made agenda for leadership teams and institutions.",
     },
     experiences: {
-      title: "Amawa Experiences",
+      title: "Team building and executive offsites in Valencia · Amawa",
       description:
-        "Expeditions, strategic team building and retreats for teams, educators and students in Nepal, the Valencia coast and Slovakia.",
+        "Offsites for leadership teams, team building in nature and group expeditions in Valencia, Nepal and Slovakia.",
     },
     nepal: {
-      title: "Nepal 2027 – In the heart of the Himalayas",
+      title: "Nepal 2027: Manaslu group trek · Amawa",
       description:
-        "International group expedition through the Manaslu region of Nepal, from 19 March to 4 April 2027.",
+        "An international group expedition through the Manaslu region, in the Himalayas of Nepal. From 19 March to 4 April 2027.",
     },
     cases: {
-      title: "Success stories",
+      title: "Innovation and internationalisation case studies · Amawa",
       description:
-        "Projects by Amawa Ventures in innovation, internationalisation and learning, with their context, challenge and results.",
+        "Real innovation, internationalisation and learning projects: where they started, what we did and what results they had.",
     },
     boost4market: {
-      title: "Boost4Market",
+      title: "Boost4Market: technology transfer with AIMPLAS · Amawa",
       description:
-        "Six weeks to take three AIMPLAS technologies from the lab to the market with entrepreneurial talent. Challenge, programme and results.",
+        "Six weeks exploring the market for three AIMPLAS technologies with teams of students and professionals. Challenge and results.",
     },
     learningThroughContribution: {
-      title: "Learning Through Contribution",
+      title: "International internships and inclusive sport in Nepal",
       description:
-        "International mobility and internship programme in Nepal with the EWE Consortium, inclusive sport and local communities.",
+        "Learning Through Contribution: Erasmus+ mobility and internships in Nepal for students and teachers, with the EWE Consortium.",
     },
     buildingStrongerBusinesses: {
-      title: "Building Stronger Businesses",
+      title: "Mentoring for startups and companies · Amawa",
       description:
-        "Strategy and business development for startups: more than 120 startups and spin-offs mentored by the founder of Amawa.",
+        "Building Stronger Businesses: strategy, customers, sales and pitch. More than 120 startups and spin-offs mentored by our founder.",
     },
     about: {
-      title: "About",
+      title: "About us: Martina Luckaničová and the team · Amawa",
       description:
-        "Who we are, where the name Amawa comes from and the professionals of the Amawa Collective, between Valencia and Košice.",
+        "Amawa Ventures works in innovation and international business from Valencia and Košice. Meet its founder and the Amawa Collective.",
     },
     lab: {
-      title: "Amawa Lab",
+      title: "Amawa Lab: articles on innovation and entrepreneurship",
       description:
-        "Articles, reflections and tools on innovation, entrepreneurship and learning by the Amawa Ventures team.",
+        "Articles, reflections and tools on startups, innovation and learning, written by the Amawa Ventures team.",
     },
     contact: {
-      title: "Contact",
+      title: "Contact: free first 30-minute call · Amawa",
       description:
-        "Tell us what you need. A first 30-minute call, free of charge, to understand your context and see what fits.",
+        "Tell us what you need. The first call lasts 30 minutes, is free of charge and helps us understand your case and how we can help.",
     },
     legalNotice: {
       title: "Legal notice",

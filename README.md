@@ -37,7 +37,7 @@ npm run build
 
 - **Change a text:** find the page in `src/content/pages`, and change `es` and `en`. If one language is missing something, `npm run typecheck` says where.
 - **Add a Lab piece:** copy a file of `src/content/lab`, change its content and add it to `src/content/lab/index.ts`. Its page, its card, the search and the sitemap update on their own.
-- **Add a page:** add its address to `src/lib/routes.ts`, its title and description to `src/content/metadata.ts`, and its folder to `src/app/[locale]`.
+- **Add a page:** add its address to `src/lib/routes.ts`, its title (as search engines will show it, up to about 60 characters) and description to `src/content/metadata.ts`, and its folder to `src/app/[locale]`.
 - **Bring Slovak back:** see the comment in `src/lib/i18n.ts`. Until then, `/sk` addresses go to English with a temporary redirect.
 
 ## Settings in Vercel

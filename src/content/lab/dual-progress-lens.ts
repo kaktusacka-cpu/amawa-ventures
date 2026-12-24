@@ -19,6 +19,11 @@ export const dualProgressLens: LabItem = {
       title: "Dual Progress Lens",
       summary:
         "Doble mirada del progreso emprendedor. Una herramienta de reflexión y diagnóstico que permite distinguir entre los avances observables de una startup y el conocimiento que ha adquirido sobre su negocio.",
+      seo: {
+        title: "Dual Progress Lens: mide el progreso de tu startup · Amawa",
+        description:
+          "Herramienta para distinguir entre los avances visibles de una startup y lo que ha aprendido sobre su negocio.",
+      },
       body: `
 <h2>Lo que hemos construido y lo que hemos aprendido</h2>
 <p>Una herramienta de reflexión para detectar cuándo la ejecución avanza más rápido que el conocimiento del negocio.</p>
@@ -51,6 +56,11 @@ export const dualProgressLens: LabItem = {
       title: "Dual Progress Lens",
       summary:
         "A dual view of entrepreneurial progress. A reflection and diagnostic tool that distinguishes between a startup’s observable progress and what it has learned about its business.",
+      seo: {
+        title: "Dual Progress Lens: assess your startup’s progress · Amawa",
+        description:
+          "A tool to tell a startup’s visible progress apart from what it has learned about its business.",
+      },
       body: `
 <h2>What we have built and what we have learned</h2>
 <p>A reflection tool to identify when execution is moving faster than our understanding of the business.</p>

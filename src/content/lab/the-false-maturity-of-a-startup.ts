@@ -31,6 +31,11 @@ export const theFalseMaturityOfAStartup: LabItem = {
       title: "La falsa madurez de una startup",
       summary:
         "¿Estamos avanzando en el negocio o en nuestra capacidad de demostrar que avanzamos?",
+      seo: {
+        title: "Cómo saber si tu startup avanza de verdad · Amawa Lab",
+        description:
+          "La falsa madurez de una startup: ¿avanza el negocio o nuestra capacidad de demostrar que avanzamos?",
+      },
       body: `
 <p>“¿Cómo podemos vender mejor nuestro producto?”, “¿Cómo enfocaríamos el pitch?”, “¿Cómo podemos convencer al cliente?”.</p>
 <p>Son preguntas con las que llegan muchos emprendedores a mis mentorías. Y, sin embargo, pocas veces empezamos hablando directamente de ventas. Cuando comenzamos a profundizar en el negocio, aparecen preguntas anteriores que todavía necesitan respuesta: a quién nos dirigimos exactamente, qué necesidad estamos resolviendo, qué valor estamos creando para ese cliente y qué evidencias tenemos de que ese valor se traduce en una oportunidad de negocio.</p>
@@ -67,6 +72,11 @@ export const theFalseMaturityOfAStartup: LabItem = {
       title: "The false maturity of a startup",
       summary:
         "Are we moving the business forward, or our ability to show that we are moving forward?",
+      seo: {
+        title: "How to know if your startup is really moving on · Amawa Lab",
+        description:
+          "The false maturity of a startup: is the business moving forward, or only our ability to show that it is?",
+      },
       body: `
 <p>"How can we sell our product better?", "How should we approach the pitch?", "How can we convince the customer?"</p>
 <p>These are the questions many entrepreneurs bring to my mentoring sessions. And yet we rarely start by talking about sales directly. As we start to dig into the business, earlier questions come up that still need answers: exactly who we are addressing, what need we are solving, what value we are creating for that customer and what evidence we have that this value translates into a business opportunity.</p>

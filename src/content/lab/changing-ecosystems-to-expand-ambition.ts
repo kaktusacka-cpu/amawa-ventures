@@ -32,6 +32,11 @@ export const changingEcosystemsToExpandAmbition: LabItem = {
       slug: "cambiar-de-ecosistema-para-ampliar-la-ambicion",
       title: "Cambiar de ecosistema para ampliar la ambición",
       summary: "Qué encuentra en Valencia una startup de Europa Central.",
+      seo: {
+        title: "Startups de Europa Central: por qué mirar a Valencia · Amawa",
+        description:
+          "Qué encuentra en Valencia una startup de Europa Central que quiere crecer en otro mercado.",
+      },
       body: `
 <p>La Comunidad Valenciana tiene prácticamente el mismo número de habitantes que toda Eslovaquia: alrededor de 5,4 millones de personas. Una sola región española representa, en términos demográficos, lo que para un emprendedor eslovaco constituye todo su mercado nacional.</p>
 <p>Esta comparación invita a reflexionar sobre algo que va más allá del tamaño de los mercados: ¿hasta qué punto el entorno en el que emprendemos condiciona nuestra manera de identificar oportunidades, construir negocios e imaginar hasta dónde podemos llegar?</p>
@@ -96,6 +101,11 @@ export const changingEcosystemsToExpandAmbition: LabItem = {
       slug: "changing-ecosystems-to-expand-ambition",
       title: "Changing ecosystems to expand ambition",
       summary: "What a Central European startup finds in Valencia.",
+      seo: {
+        title: "Central European startups: why look at Valencia · Amawa",
+        description:
+          "What a Central European startup that wants to grow in another market finds in Valencia.",
+      },
       body: `
 <p>The Valencian Community has almost exactly as many inhabitants as the whole of Slovakia: around 5.4 million people. In demographic terms, a single Spanish region represents what, for a Slovak entrepreneur, is the entire national market.</p>
 <p>This comparison invites us to think about something beyond the size of markets: to what extent does the environment in which we start a business shape the way we spot opportunities, build companies and imagine how far we can go?</p>

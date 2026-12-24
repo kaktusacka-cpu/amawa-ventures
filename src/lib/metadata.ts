@@ -21,12 +21,7 @@ export function pageMetadata(locale: Locale, page: PageName): Metadata {
   const paths = Object.fromEntries(locales.map((other) => [other, routePath(other, page)]));
 
   return {
-    title:
-      page === "home"
-        ? {
-            absolute: `${title} · ${locale === "es" ? "Innovación entre España y Europa Central" : "Innovation between Spain and Central Europe"}`,
-          }
-        : title,
+    title: legalPages.includes(page) ? title : { absolute: title },
     description,
     alternates: { canonical: path, languages: languageAlternates(paths) },
     openGraph: {

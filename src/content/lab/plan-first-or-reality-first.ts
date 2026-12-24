@@ -65,6 +65,11 @@ export const planFirstOrRealityFirst: LabItem = {
       slug: "plan-first-or-reality-first",
       title: "Plan first or reality first?",
       summary: "We tend to over-plan. What is the most important thing we don’t yet know?",
+      seo: {
+        title: "Plan first or reality first? Avoid over-planning · Amawa Lab",
+        description:
+          "We tend to over-plan. What is the most important thing we don’t yet know?",
+      },
       body: `
 <p>Lately I have had the chance to observe an interesting pattern. It is, of course, easier to spot from the outside than from within, although I slip into it myself from time to time.</p>
 <p><strong>We tend to over-plan.</strong></p>

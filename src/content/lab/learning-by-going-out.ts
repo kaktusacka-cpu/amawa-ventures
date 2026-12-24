@@ -30,6 +30,11 @@ export const learningByGoingOut: LabItem = {
       title: "Aprender saliendo",
       summary:
         "Por qué caminar puede cambiar nuestra forma de pensar, conversar y tomar decisiones.",
+      seo: {
+        title: "Por qué caminar ayuda a pensar y decidir · Amawa Lab",
+        description:
+          "Por qué caminar puede cambiar nuestra forma de pensar, conversar y tomar decisiones.",
+      },
       body: `
 <p>Hace tiempo, un directivo con el que tenía una reunión de trabajo me propuso algo poco habitual: en lugar de reunirnos en su despacho, saldríamos a caminar por la montaña que había detrás de sus oficinas.</p>
 <p>El contexto era informal, pero la conversación no lo era en absoluto. Hablamos de estrategia, de oportunidades y de cuestiones que requerían reflexión. El cambio de entorno aportaba una dinámica diferente al diálogo, con espacio para pensar, escuchar y explorar ideas.</p>
@@ -81,6 +86,11 @@ export const learningByGoingOut: LabItem = {
       slug: "learning-by-going-out",
       title: "Learning by going out",
       summary: "Why walking can change the way we think, talk and make decisions.",
+      seo: {
+        title: "Walking meetings: why walking helps us think · Amawa Lab",
+        description:
+          "Why walking can change the way we think, talk and make decisions.",
+      },
       body: `
 <p>Some time ago, an executive I was due to meet for work suggested something unusual: instead of meeting in his office, we would go for a walk up the mountain behind his offices.</p>
 <p>The setting was informal, but the conversation was anything but. We talked about strategy, about opportunities and about issues that called for reflection. The change of scenery gave the dialogue a different dynamic, with room to think, listen and explore ideas.</p>

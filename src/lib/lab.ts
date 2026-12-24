@@ -23,13 +23,14 @@ export function getLabItem(id: string): LabItem | undefined {
   return labItems.find((item) => item.id === id);
 }
 
-export function findLabVersion(slug: string) {
-  for (const item of labItems) {
-    for (const [language, version] of Object.entries(item.languages)) {
-      if (version.slug === slug) return { item, language: language as LabLanguage, version };
-    }
-  }
-  return null;
+/** Looks first in the language of the address, because a piece can share its slug between languages. */
+export function findLabVersion(slug: string, locale: Locale) {
+  const matches = labItems.flatMap((item) =>
+    Object.entries(item.languages)
+      .filter(([, version]) => version.slug === slug)
+      .map(([language, version]) => ({ item, language: language as LabLanguage, version })),
+  );
+  return matches.find(({ language }) => language === locale) ?? matches[0] ?? null;
 }
 
 /** What a card needs; light enough to send to the browser. */
