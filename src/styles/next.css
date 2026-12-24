@@ -1,0 +1,35 @@
+/* Small rules that only the Next.js version needs. */
+.status {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--stone);
+  color: var(--muted);
+  padding: 0.25em 0.75em;
+  border-radius: 999px;
+  justify-self: start;
+}
+:where(img) {
+  height: auto;
+}
+main:focus {
+  outline: none;
+}
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+/* Waiting for a message, the status line takes no space. */
+[role="status"]:empty {
+  position: absolute;
+}

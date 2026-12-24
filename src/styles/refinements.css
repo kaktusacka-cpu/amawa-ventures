@@ -1,0 +1,459 @@
+/* Final adjustments: these rules win over the previous files */
+.line-body p {
+  font-size: 0.93rem;
+}
+.line-body p + p {
+  margin-top: 10px;
+}
+.lede.detail {
+  margin-top: 14px;
+}
+@media (max-width: 700px) {
+  [data-view="nepal"] .imm-hero img {
+    object-position: 68% 50% !important;
+  }
+}
+.impulsar.solo p {
+  margin-top: 0;
+  color: #334155;
+  font-size: 1.05rem;
+}
+[data-view="programs"] .page-hero h1 {
+  max-width: 18ch;
+}
+/* The photo adapts to the text, not the other way round */
+@media (min-width: 761px) {
+  [data-view="programs"] .offer {
+    min-height: 320px;
+  }
+  [data-view="programs"] .offer img {
+    height: 0;
+    min-height: 100%;
+  }
+}
+@media (max-width: 760px) {
+  [data-view="programs"] .offer img {
+    height: 240px;
+  }
+}
+.hero-sub {
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  line-height: 1.5;
+  max-width: 46ch;
+  margin-top: 18px;
+  color: #fff;
+}
+.impulsar {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.impulsar li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px 24px 26px;
+}
+.impulsar svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: #17695c;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  display: block;
+  margin-bottom: 14px;
+}
+.impulsar p {
+  color: #52606d;
+  margin-top: 8px;
+}
+.offer-sub {
+  font-weight: 600;
+}
+.goals-t {
+  font-weight: 600;
+}
+.goals {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 4px;
+}
+.offer-caso {
+  font-size: 0.92rem;
+}
+.offer-caso a {
+  color: #475569;
+  text-underline-offset: 3px;
+}
+.offer-caso a:hover {
+  color: #17695c;
+}
+.mini3.tres {
+  grid-template-columns: repeat(3, 1fr);
+}
+.prog-cta {
+  margin-top: 32px;
+  text-align: center;
+}
+.steps.cuatro {
+  grid-template-columns: repeat(4, 1fr);
+}
+.prog-casos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 32px;
+}
+@media (max-width: 1000px) {
+  .steps.cuatro,
+  .impulsar,
+  .mini3.tres {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .steps.cuatro,
+  .impulsar,
+  .mini3.tres,
+  .prog-casos {
+    grid-template-columns: 1fr;
+  }
+}
+.logo img[data-logo="inovia"],
+.logo img[data-logo="redit"],
+.logo img[data-logo="valenciainnovationcapital"],
+.logo img[data-logo="ewe"] {
+  mix-blend-mode: multiply;
+}
+.logo img[data-logo="redit"],
+.logo img[data-logo="valenciainnovationcapital"] {
+  filter: brightness(1.09);
+}
+.logo img[data-logo="inqb"] {
+  width: auto;
+  height: 58px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+body.site .lines {
+  align-items: stretch;
+}
+body.site .line,
+body.site .line:hover,
+body.site .line:focus-visible {
+  flex: 1 1 0 !important;
+}
+body.site .line {
+  transition: none;
+}
+@media (max-width: 900px) {
+  body.site .line,
+  body.site .line:hover,
+  body.site .line:focus-visible {
+    flex: 0 0 auto !important;
+  }
+}
+/* Figures and map in one section */
+#puente .stats {
+  margin: 32px auto 0;
+}
+/* Figures: one line per text, so the four numbers are centred and level */
+body.site #puente .stats {
+  gap: 14px;
+}
+body.site #puente .stats > div {
+  padding: 26px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+body.site #puente .stats > div > span {
+  max-width: none;
+  margin-top: 8px;
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+@media (max-width: 979px) {
+  body.site #puente .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  body.site #puente .stats > div > span {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 600px) {
+  body.site #puente .stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  body.site #puente .stats > div {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 14px 18px;
+    text-align: left;
+  }
+  body.site #puente .stats b {
+    font-size: 2rem;
+    flex: 0 0 96px;
+    text-align: right;
+  }
+  body.site #puente .stats > div > span {
+    margin: 0;
+    white-space: normal;
+    line-height: 1.35;
+  }
+}
+#puente .ways {
+  margin: 36px auto 0;
+  max-width: 1040px;
+  gap: 48px;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+}
+#puente .ways .map {
+  height: 460px;
+}
+#puente .map .arc:not(.main) {
+  stroke-width: 2;
+  stroke-dasharray: 6 6;
+  opacity: 0.8;
+}
+#puente .map .arc.main {
+  stroke-width: 3;
+}
+#puente .way-list {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+#puente .way {
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 24px;
+}
+#puente .way h3 {
+  font-size: 1.1rem;
+  color: #17695c;
+}
+#puente .way .go {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--clay);
+  font-weight: 600;
+  font-size: 1rem;
+}
+#puente .way h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+#puente .way h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+}
+#puente .way h3 a:focus-visible {
+  outline: none;
+}
+#puente .way h3 a:focus-visible::after {
+  outline: 3px solid #17695c;
+  outline-offset: 2px;
+}
+#puente .way {
+  position: relative;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+#puente .way:hover {
+  border-color: #17695c;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+#puente .way:hover .go {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#bridge-a-espana,
+#bridge-a-europa {
+  scroll-margin-top: 170px;
+  border-radius: 14px;
+}
+@media (max-width: 860px) {
+  #bridge-a-espana,
+  #bridge-a-europa {
+    scroll-margin-top: 110px;
+  }
+}
+#bridge-a-espana:target,
+#bridge-a-europa:target {
+  animation: llegada 2.6s ease-out;
+}
+@keyframes llegada {
+  0%,
+  45% {
+    background: #dcefe9;
+    box-shadow: 0 0 0 16px #dcefe9;
+  }
+  100% {
+    background: transparent;
+    box-shadow: 0 0 0 16px transparent;
+  }
+}
+#puente .way ul {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+#puente .way li b {
+  display: block;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+#puente .way li span {
+  display: block;
+  color: #475569;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+.dirs.both {
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(28px, 5vw, 64px);
+}
+@media (max-width: 860px) {
+  #puente .ways {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  #puente .ways .map {
+    height: auto;
+  }
+  .dirs.both {
+    grid-template-columns: 1fr;
+  }
+}
+/* Our approach, as an accordion */
+.area-list button {
+  position: relative;
+  padding-right: 36px;
+}
+.area-list button::after {
+  content: "";
+  position: absolute;
+  right: 14px;
+  top: 24px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #94a3b8;
+  border-bottom: 2px solid #94a3b8;
+  transform: rotate(45deg);
+  transition:
+    transform 0.3s,
+    border-color 0.3s;
+}
+.area-list button.on::after {
+  transform: rotate(-135deg);
+  top: 28px;
+  border-color: var(--tone, #17695c);
+}
+.area-list h3 {
+  font-size: 1.1rem;
+  color: #64748b;
+  transition:
+    font-size 0.3s,
+    color 0.3s;
+}
+.area-list button.on h3 {
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+.area-list.js-acc button p {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  margin-top: 0;
+  transition:
+    max-height 0.45s ease,
+    opacity 0.3s ease,
+    margin-top 0.3s;
+}
+.area-list.js-acc button.on p {
+  max-height: 480px;
+  opacity: 1;
+  margin-top: 8px;
+}
+/* Agenda labels that never cover the text */
+.ag .badge {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.3;
+  max-width: 100%;
+}
+@media (min-width: 761px) {
+  .ag {
+    grid-template-columns: 200px minmax(0, 1fr) auto;
+  }
+}
+/* Closing block: two options */
+body.site .close h2 {
+  max-width: none;
+}
+/* The closing block joins the previous section only when both share the background; after a green or grey band it keeps some air */
+body.site:not(:has([data-view] > :is(.saliendo, .tint):last-child)) .close {
+  padding-top: 0;
+}
+.paths.dos {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 980px;
+  margin-inline: auto;
+}
+.paths.dos .path {
+  padding: 32px;
+  grid-template-rows: auto auto 1fr auto;
+}
+.paths.dos .path h3 {
+  font-size: 1.3rem;
+}
+.paths.dos .peq {
+  font-size: 0.93rem;
+}
+.paths.dos .btn {
+  justify-content: center;
+  text-align: center;
+}
+.paths.dos .main .btn {
+  background: #fff;
+  color: #17695c;
+  margin-top: 10px;
+}
+.paths.dos .main .btn:hover {
+  background: #e7f4ef;
+}
+.paths.dos .news {
+  grid-row: 4;
+  margin-top: 10px;
+}
+@media (max-width: 860px) {
+  .paths.dos {
+    grid-template-columns: 1fr;
+  }
+  .paths.dos .path {
+    padding: 26px;
+  }
+}

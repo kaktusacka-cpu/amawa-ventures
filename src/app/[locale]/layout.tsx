@@ -1,40 +1,73 @@
-import { notFound } from "next/navigation";
-import { RouteScrollManager } from "@/components/route-scroll-manager";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteNavbar } from "@/components/site-navbar";
-import { SkipToContent } from "@/components/skip-to-content";
-import { isLocale, locales, type Locale } from "@/lib/i18n";
-import { getDocumentsContent, getHomePageContent } from "@/lib/notion/get-content";
+import type { Metadata, Viewport } from "next";
+import { Inter, Newsreader } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import type { ReactNode } from "react";
+import { SiteFooter } from "@/components/layout/footer";
+import { SiteHeader } from "@/components/layout/header";
+import { SkipLink } from "@/components/layout/skip-link";
+import { BrandSymbols } from "@/components/ui/brand-marks";
+import { JsonLd } from "@/components/ui/json-ld";
+import { siteConfig } from "@/config/site";
+import { locales } from "@/lib/i18n";
+import { readLocale } from "@/lib/page";
+import { getSiteUrl } from "@/lib/site-url";
+import "@/styles/index.css";
+
+const newsreader = Newsreader({
+  subsets: ["latin", "latin-ext"],
+  axes: ["opsz"],
+  style: ["normal", "italic"],
+  variable: "--font-newsreader",
+});
+
+const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter" });
+
+export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
+  title: { default: "Amawa Ventures", template: "%s · Amawa Ventures" },
+  icons: { icon: "/logo-amawa-mark.svg" },
+};
+
+export const viewport: Viewport = { themeColor: "#ffffff", viewportFit: "cover" };
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
-export default async function LocaleLayout({
-  children,
-  params,
-}: Readonly<{
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-}>) {
-  const { locale } = await params;
+type LocaleLayoutProps = { children: ReactNode; params: Promise<{ locale: string }> };
 
-  if (!isLocale(locale)) {
-    notFound();
-  }
-
-  const [content, documents] = await Promise.all([
-    getHomePageContent(locale as Locale),
-    getDocumentsContent(locale as Locale),
-  ]);
+export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
+  const locale = await readLocale(params);
 
   return (
-    <div className="flex min-h-screen flex-col bg-surface">
-      <SkipToContent locale={locale as Locale} />
-      <RouteScrollManager />
-      <SiteNavbar locale={locale as Locale} labels={content.nav} />
-      <div id="main-content" tabIndex={-1} className="flex-1">{children}</div>
-      <SiteFooter footer={content.footer} documents={documents} locale={locale as Locale} />
-    </div>
+    <html lang={locale} className={`${newsreader.variable} ${inter.variable}`}>
+      <body className="site">
+        <SkipLink locale={locale} />
+        <BrandSymbols />
+        <SiteHeader locale={locale} />
+        {children}
+        <SiteFooter locale={locale} />
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            name: "Amawa Ventures",
+            legalName: "Amawa Ventures s. r. o.",
+            url: getSiteUrl(),
+            logo: `${getSiteUrl()}/logo-amawa-full.svg`,
+            email: siteConfig.email,
+            founder: { "@type": "Person", name: "Martina Luckaničová" },
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Hemerkova 1320/12",
+              postalCode: "040 23",
+              addressLocality: "Košice",
+              addressCountry: "SK",
+            },
+          }}
+        />
+        <Analytics />
+      </body>
+    </html>
   );
 }
