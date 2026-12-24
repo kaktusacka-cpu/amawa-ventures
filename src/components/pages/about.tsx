@@ -297,6 +297,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
               "startupvalencia",
               "opentop",
               "camara",
+              "skylab",
               "aimplas",
               "ickk",
               "technicom",

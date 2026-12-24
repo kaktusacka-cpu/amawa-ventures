@@ -86,6 +86,9 @@ export function ProgramsPage({ locale }: { locale: Locale }) {
       <section className="band">
         <div className="wrap">
           <h2>{t.programs.title}</h2>
+          <p className="lede" style={{ marginTop: "18px", maxWidth: "64ch" }}>
+            {t.programs.lead}
+          </p>
           <div className="offers">
             <article className="offer">
               <Image
@@ -226,7 +229,7 @@ export function ProgramsPage({ locale }: { locale: Locale }) {
           <h2>{t.partners.title}</h2>
           <PartnerLogos
             locale={locale}
-            ids={["uv", "upv", "ue", "startupvalencia", "camara", "technicom", "aimplas"]}
+            ids={["ickk", "technicom", "oceanica", "inqb", "skylab", "startupvalencia", "redit", "aimplas", "verbal", "inovia"]}
             style={{ marginTop: "32px" }}
           />
         </div>

@@ -3,6 +3,7 @@ import redit from "@/assets/logos/redit.png";
 import startupvalencia from "@/assets/logos/startupvalencia.png";
 import opentop from "@/assets/logos/opentop.png";
 import camara from "@/assets/logos/camara.png";
+import skylab from "@/assets/logos/skylab.png";
 import aimplas from "@/assets/logos/aimplas.png";
 import ickk from "@/assets/logos/ickk.png";
 import technicom from "@/assets/logos/technicom.png";
@@ -36,6 +37,7 @@ export const partners = {
   },
   opentop: { logo: opentop, name: "Opentop", url: "https://www.opentop.es" },
   camara: { logo: camara, name: "Cámara Valencia", url: "https://www.camaravalencia.com" },
+  skylab: { logo: skylab, name: "SkyLab", url: "https://skylab.camaravalencia.com" },
   aimplas: { logo: aimplas, name: "AIMPLAS", url: "https://www.aimplas.es" },
   ickk: { logo: ickk, name: "ICKK", url: "https://www.ickk.sk" },
   technicom: { logo: technicom, name: "UVP Technicom", url: "https://www.uvptechnicom.sk" },

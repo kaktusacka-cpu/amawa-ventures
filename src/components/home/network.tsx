@@ -22,6 +22,7 @@ export function NetworkSection({ locale }: { locale: Locale }) {
             "startupvalencia",
             "opentop",
             "camara",
+            "skylab",
             "aimplas",
             "ickk",
             "technicom",
